@@ -1,0 +1,27 @@
+name: GENESIS-000.3
+on:
+  push:
+    paths:
+      - 'liminal-genesis-000.3/**'
+      - '.github/workflows/genesis-000-3.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install pytest
+      - run: python -m pytest -q liminal-genesis-000.3/test_persistence.py
+      - run: python liminal-genesis-000.3/test_persistence.py > results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: persistence-${{ matrix.python }}
+          path: results.json
