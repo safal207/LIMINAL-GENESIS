@@ -1,0 +1,32 @@
+name: GENESIS-000.4
+on:
+  push:
+    paths:
+      - 'liminal-genesis-000.4/**'
+      - '.github/workflows/genesis-000-4.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    defaults:
+      run:
+        working-directory: liminal-genesis-000.4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install pytest
+      - run: python -m pytest -q
+      - run: python resilience.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resilience-${{ matrix.python }}
+          path: |
+            liminal-genesis-000.4/results.csv
+            liminal-genesis-000.4/summary.json
