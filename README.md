@@ -8,8 +8,9 @@ Bounded computational research into self-organization, adaptation and possible p
 | GENESIS-001 — adaptive cell | [001](liminal-genesis-001/) | 28/28 |
 | GENESIS-002 — changing environments | [002](liminal-genesis-002/) | 44/44 |
 | GENESIS-000.2 — self-organization | [000.2](liminal-genesis-000.2/README.md) | 32/32 |
+| GENESIS-000.3 — digital graph persistence | [000.3](liminal-genesis-000.3/README.md) | 6/6 |
 
-137 local tests passed on Python 3.13.5. GitHub Actions independently tests each project on Python 3.11–3.13 and reproduces the new experiment.
+137 historical local tests passed on Python 3.13.5. GitHub Actions independently tests each project on Python 3.11–3.13 and reproduces the new experiment.
 
 ## Findings
 
@@ -20,6 +21,8 @@ Bounded computational research into self-organization, adaptation and possible p
 
 Historical summaries: [results](results/). Full original archives and raw datasets remain in the local repository package; original ZIP hashes are in [archives/SHA256SUMS](archives/SHA256SUMS). Remote publication contains the Python sources, tests, dependency manifests and selected results. No claim of byte-identical archival mirroring.
 
+- 000.3: connected digital graph retained more final activity than fragmented graphs, including in the uninterrupted control; specific outage resilience is not established. 3,200 runs and six new local tests passed.
+
 ## Next step
 
-Matched-rate topology controls and interruption of energy supply. No biological experiment or autonomous real-world agent is part of this repository.
+Match initial states at outage onset and test parameter sensitivity in the digital graph model. No biological experiment or autonomous real-world agent is part of this repository.
