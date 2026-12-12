@@ -9,6 +9,7 @@ Bounded computational research into self-organization, adaptation and possible p
 | GENESIS-002 — changing environments | [002](liminal-genesis-002/) | 44/44 |
 | GENESIS-000.2 — self-organization | [000.2](liminal-genesis-000.2/README.md) | 32/32 |
 | GENESIS-000.3 — digital graph persistence | [000.3](liminal-genesis-000.3/README.md) | 6/6 |
+| GENESIS-000.4 — digital graph resilience | [000.4](liminal-genesis-000.4/README.md) | 12/12 |
 
 137 historical local tests passed on Python 3.13.5. GitHub Actions independently tests each project on Python 3.11–3.13 and reproduces the new experiment.
 
@@ -23,6 +24,8 @@ Historical summaries: [results](results/). Full original archives and raw datase
 
 - 000.3: connected digital graph retained more final activity than fragmented graphs, including in the uninterrupted control; specific outage resilience is not established. 3,200 runs and six new local tests passed.
 
+- 000.4: 86,400 runs with matched initial states; ring has higher pooled final activity, but baseline-adjusted absolute outage penalties depend on parameters and topology. No universal resilience advantage.
+
 ## Next step
 
-Match initial states at outage onset and test parameter sensitivity in the digital graph model. No biological experiment or autonomous real-world agent is part of this repository.
+Test history dependence and memory in a separate digital model. No biological experiment or autonomous real-world agent is part of this repository.
