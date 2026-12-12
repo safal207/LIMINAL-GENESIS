@@ -1,27 +1,25 @@
 # LIMINAL GENESIS
 
-Исследовательская абстрактно-логическая среда M,E,I,R,S,T,F для изучения самоорганизации и адаптации. Все модели — цифровые абстракции, не доказательство возникновения биологической жизни, сознания или волновой генетики.
+Bounded computational research into self-organization, adaptation and possible prerequisites of natural intelligence. These are digital abstractions, not evidence of biological life, consciousness or wave genetics.
 
-## Этапы
-
-| Этап | Версия | Локальный Pytest |
+| Stage | Source and tests | Local Pytest |
 |---|---|---:|
-| GENESIS-000 — ABIOGENESIS | 0.0.1 | 33/33 |
-| GENESIS-001 — адаптивная клетка | 0.1.0 | 28/28 |
-| GENESIS-002 — адаптация к изменению среды | 0.2.0 | 44/44 |
+| GENESIS-000 — abiogenesis toy model | [000](liminal-genesis-000/) | 33/33 |
+| GENESIS-001 — adaptive cell | [001](liminal-genesis-001/) | 28/28 |
+| GENESIS-002 — changing environments | [002](liminal-genesis-002/) | 44/44 |
+| GENESIS-000.2 — self-organization | [000.2](liminal-genesis-000.2/README.md) | 32/32 |
 
-## Результаты и ограничения
+137 local tests passed on Python 3.13.5. GitHub Actions independently tests each project on Python 3.11–3.13 and reproduces the new experiment.
 
-- 000: при заданных порогах активации импульсная энергия способствует образованию связей. Локальное поле не превзошло перемешанный контроль. Самоподдержание и химическое происхождение жизни не доказаны.
-- 001: накопленная стратегия сохранялась в заданной среде после выключения обучения. Универсальная адаптация не доказана.
-- 002: при дефиците ресурсов модель устойчивее выбранных контролей, но при быстрых переменах уступает некоторым из них. Исследовательская приёмка частичная.
+## Findings
 
-WAVE LAB — вычислительная гипотеза, не подтверждение биологических утверждений Гаряева.
+- 000: threshold-dependent pulse advantage, no demonstrated local field advantage over shuffled controls.
+- 001: frozen learned strategy retained on the specified schedules.
+- 002: scarcity resilience improved; rapid changes remain a weakness.
+- 000.2: energy-dependent population recovery in a fixed catalytic model; no demonstrated advantage of the cycle topology or local field over shuffled controls.
 
-## Происхождение данных
+Historical summaries: [results](results/). Full original archives and raw datasets remain in the local repository package; original ZIP hashes are in [archives/SHA256SUMS](archives/SHA256SUMS). Remote publication contains the Python sources, tests, dependency manifests and selected results. No claim of byte-identical archival mirroring.
 
-Локальный исходный коммит: `2ac8ccd11d80e0aa1d5dd3295060aa2a7632c1a6`. Публикация выполняется поэтапно; локальные исходные ZIP, Git Bundle и сырые экспериментальные траектории сохранены отдельно. Удалённый CI пока не подтверждён.
+## Next step
 
-## Следующий этап
-
-GENESIS-000.2: абстрактные реакционные сети, энергетически обеспеченные циклы самоподдержания, проверка восстановления структур и усиленные контроли WAVE LAB. Без заранее заданной цели выживания.
+Matched-rate topology controls and interruption of energy supply. No biological experiment or autonomous real-world agent is part of this repository.

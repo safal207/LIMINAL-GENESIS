@@ -1,0 +1,40 @@
+name: GENESIS research QA
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project: ['000', '000.2', '001', '002']
+        python: ['3.11', '3.12', '3.13']
+    defaults:
+      run:
+        working-directory: liminal-genesis-${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: |
+          if [ -f requirements-dev.txt ]; then
+            python -m pip install -r requirements-dev.txt
+          else
+            python -m pip install -e '.[test]'
+          fi
+      - run: python -m pytest -q
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python experiment.py
+        working-directory: liminal-genesis-000.2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-000-2-reproduced-results
+          path: liminal-genesis-000.2/results/
