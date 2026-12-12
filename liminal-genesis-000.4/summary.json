@@ -1,0 +1,41 @@
+{
+  "rows": 432,
+  "runs": 86400,
+  "ticks": 5328000,
+  "groups": {
+    "6": {
+      "outage_end": 1.395,
+      "final": 2.743240740740741,
+      "control_final": 4.461296296296296,
+      "loss": 1.7180555555555554,
+      "ring_relative_resilience": 0
+    },
+    "4+2": {
+      "outage_end": 1.395,
+      "final": 2.0433333333333334,
+      "control_final": 3.6946296296296297,
+      "loss": 1.6512962962962963,
+      "ring_relative_resilience": -0.06675925925925925
+    },
+    "3+3": {
+      "outage_end": 1.395,
+      "final": 1.9847222222222223,
+      "control_final": 3.767962962962963,
+      "loss": 1.7832407407407407,
+      "ring_relative_resilience": 0.06518518518518518
+    },
+    "2+2+2": {
+      "outage_end": 1.395,
+      "final": 1.4062962962962964,
+      "control_final": 2.6908333333333334,
+      "loss": 1.284537037037037,
+      "ring_relative_resilience": -0.4335185185185185
+    }
+  },
+  "comparisons": 162,
+  "replicated_positive": 57,
+  "replicated_negative": 45,
+  "nominal": {
+    "note": "Exploratory paired normal intervals, unadjusted; not confirmatory."
+  }
+}
