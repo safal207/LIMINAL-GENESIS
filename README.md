@@ -29,3 +29,7 @@ Historical summaries: [results](results/). Full original archives and raw datase
 ## Next step
 
 Test history dependence and memory in a separate digital model. No biological experiment or autonomous real-world agent is part of this repository.
+
+## GENESIS-000.3 — EMERGENCE (parallel reaction-network track)
+
+[Model, protocol and results](liminal-genesis-000.3-emergence/README.md): 24 graphs, 1,320 runs, 44 new tests. The selected graph failed to outperform the pooled control on held-out seeds. 181 local tests passed across the original four models plus this track; the separate persistence and resilience stages are preserved.

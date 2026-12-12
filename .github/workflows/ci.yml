@@ -8,7 +8,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: ['000', '000.2', '001', '002']
+        project: ['000', '000.2', '000.3-emergence', '001', '002']
         python: ['3.11', '3.12', '3.13']
     defaults:
       run:
@@ -38,3 +38,19 @@ jobs:
         with:
           name: genesis-000-2-reproduced-results
           path: liminal-genesis-000.2/results/
+  emergence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python experiment.py --out reproduced
+        working-directory: liminal-genesis-000.3-emergence
+      - name: Compare reproduced summary with local reference
+        working-directory: liminal-genesis-000.3-emergence
+        run: python -c "import json; assert json.load(open('reproduced/summary.json')) == json.load(open('results/summary.json'))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-000-3-emergence-reproduced-results
+          path: liminal-genesis-000.3-emergence/reproduced/
