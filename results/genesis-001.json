@@ -1,0 +1,56 @@
+{
+  "training_steps": 24,
+  "balanced": {
+    "learned": {
+      "steps": 100,
+      "optimal_actions": 100,
+      "accuracy": 1,
+      "final_energy": 20,
+      "survived": true,
+      "active_steps": 100,
+      "energy_ledger_valid": true,
+      "memory_unchanged": true
+    },
+    "baseline": {
+      "steps": 100,
+      "optimal_actions": 50,
+      "accuracy": 0.5,
+      "final_energy": 12,
+      "survived": true,
+      "active_steps": 100,
+      "energy_ledger_valid": true,
+      "memory_unchanged": true
+    }
+  },
+  "challenge": {
+    "learned": {
+      "steps": 100,
+      "optimal_actions": 100,
+      "accuracy": 1,
+      "final_energy": 20,
+      "survived": true,
+      "active_steps": 100,
+      "energy_ledger_valid": true,
+      "memory_unchanged": true
+    },
+    "baseline": {
+      "steps": 100,
+      "optimal_actions": 2,
+      "accuracy": 0.02,
+      "final_energy": 0,
+      "survived": false,
+      "active_steps": 10,
+      "energy_ledger_valid": true,
+      "memory_unchanged": true
+    }
+  },
+  "criteria": {
+    "learned_accuracy_at_least_90_pct": true,
+    "gain_at_least_30_percentage_points": true,
+    "survives_100_steps_in_both_schedules": true,
+    "memory_frozen": true,
+    "energy_conserved": true,
+    "checkpoint_replay_identical": true
+  },
+  "passed": true
+}
