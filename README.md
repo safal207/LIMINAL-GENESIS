@@ -33,3 +33,7 @@ Test history dependence and memory in a separate digital model. No biological ex
 ## GENESIS-000.3 — EMERGENCE (parallel reaction-network track)
 
 [Model, protocol and results](liminal-genesis-000.3-emergence/README.md): 24 graphs, 1,320 runs, 44 new tests. The selected graph failed to outperform the pooled control on held-out seeds. 181 local tests passed across the original four models plus this track; the separate persistence and resilience stages are preserved.
+
+## GENESIS — INFORMATION MEMORY
+
+[Model, protocol and results](liminal-genesis-information-memory/README.md): 29 new local tests, 6,400 paired runs. Temporary structural history dependence observed; the primary lag-32 behavioral effect did not replicate in both seed blocks. Exact reset and sham give identical responses. 210 local tests passed across the original four models, emergence and information memory; the separate persistence and resilience stages are preserved.
