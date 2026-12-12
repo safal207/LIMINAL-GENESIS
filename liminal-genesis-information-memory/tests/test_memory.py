@@ -27,23 +27,19 @@ def test_local_swap_and_conservation():
         assert m==int(s!=t)
         s=t
 
-
 def test_same_microstate_same_future():
     s=initial(99); events=schedule(8,50)
     assert evolve(s,events,(0,)*N)==evolve(tuple(s),events,(0,)*N)
-
 
 def test_macrostate_insufficient():
     a=(1,)*K+(0,)*(N-K); b=(1,0)*K
     assert sum(a)==sum(b)==K and bonds(a)==7 and bonds(b)==0
     assert step(a,0,0,(0,)*N)[1]==0 and step(b,0,0,(0,)*N)[1]==1
 
-
 def test_bad_conditions():
     with pytest.raises(ValueError): pair(1,1,'intact')
     with pytest.raises(ValueError): pair(1,0,'unknown')
     with pytest.raises(ValueError): field('unknown',0)
-
 
 def test_small_experiment(tmp_path):
     r=experiment(tmp_path,2)
