@@ -43,6 +43,10 @@ The ten original modules have **295 tests** at [b45f13e](https://github.com/safa
 | [Retention](liminal-genesis-information-retention/) | In 2,880 paired runs, one of 18 structural comparisons favored the local rule in both blocks. No probe advantage replicated. | 32 |
 | [Heritage](liminal-genesis-information-heritage/) | Across 3,000 trajectories, strong imposed signals briefly increased overlap with the donor. Durable transmission remains unproven. | 35 |
 
+| [Stabilization](liminal-genesis-information-stabilization/) | In 7,200 trajectories, local retention beat neutral diffusion in two comparisons but not calibrated slowdown in any of 24 comparisons across both blocks. | 31 |
+
+[Research follow-up: stabilization](research/LG-STABILIZATION-001/). The ten original modules and LG-R001 results remain unchanged.
+
 [Historical summaries](results/) and [original archive hashes](archives/SHA256SUMS) document earlier stages. The repository includes selected results, source and tests. The original ZIPs and some raw datasets are kept separately.
 
 ## Collaboration
