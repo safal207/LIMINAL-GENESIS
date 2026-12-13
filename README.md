@@ -37,3 +37,7 @@ Test history dependence and memory in a separate digital model. No biological ex
 ## GENESIS — INFORMATION MEMORY
 
 [Model, protocol and results](liminal-genesis-information-memory/README.md): 29 new local tests, 6,400 paired runs. Temporary structural history dependence observed; the primary lag-32 behavioral effect did not replicate in both seed blocks. Exact reset and sham give identical responses. 210 local tests passed across the original four models, emergence and information memory; the separate persistence and resilience stages are preserved.
+
+## GENESIS — INFORMATION RETENTION
+
+[Model, protocol and results](liminal-genesis-information-retention/README.md): 32 new local tests, 2,880 paired evaluation runs and six parameter settings. One of 18 setting/lag structural contrasts versus the calibrated slowdown control replicated nominally positively in both seed blocks; no behavioral advantage replicated. Exploratory, not proof of durable functional memory.
