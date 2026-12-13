@@ -41,3 +41,7 @@ Test history dependence and memory in a separate digital model. No biological ex
 ## GENESIS — INFORMATION RETENTION
 
 [Model, protocol and results](liminal-genesis-information-retention/README.md): 32 new local tests, 2,880 paired evaluation runs and six parameter settings. One of 18 setting/lag structural contrasts versus the calibrated slowdown control replicated nominally positively in both seed blocks; no behavioral advantage replicated. Exploratory, not proof of durable functional memory.
+
+## GENESIS — INFORMATION HERITAGE
+
+[Model, protocol and results](liminal-genesis-information-heritage/README.md): 35 new local tests, 3,000 trajectories. Direct and smoothed spatial signals outperform their respective shuffled controls immediately at strong coupling; durable transmission after removal is not established. This is a fixed computational bias, not autonomous inheritance or a physical field.

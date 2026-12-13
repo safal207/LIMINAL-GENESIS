@@ -8,7 +8,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: ['000', '000.2', '000.3-emergence', 'information-memory', 'information-retention', '001', '002']
+        project: ['000', '000.2', '000.3-emergence', 'information-memory', 'information-retention', 'information-heritage', '001', '002']
         python: ['3.11', '3.12', '3.13']
     defaults:
       run:
@@ -86,3 +86,19 @@ jobs:
         with:
           name: genesis-information-retention-reproduced-results
           path: liminal-genesis-information-retention/reproduced/
+  information-heritage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python experiment.py --out reproduced
+        working-directory: liminal-genesis-information-heritage
+      - name: Verify reproduced data
+        working-directory: liminal-genesis-information-heritage
+        run: sha256sum -c results/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-information-heritage-reproduced-results
+          path: liminal-genesis-information-heritage/reproduced/
