@@ -5,7 +5,7 @@
 
 **How long can a digital system retain a trace of a signal after it disappears?** LIMINAL GENESIS explores self-organization, adaptation and history dependence with small, reproducible Python simulations.
 
-In one 16-site ring model, an outside observer can infer the earlier input with **57.40% accuracy after 512 proposals**. By 2,048 proposals that drops to **50.33%**, close to chance. [LG-R001](research/LG-R001/) shows the calculation and its limits. Whether a receiver can use the trace to improve an outcome is still open.
+In one 16-site ring model, an outside observer can infer the earlier input with **57.40% accuracy after 512 proposals**. By 2,048 proposals that drops to **50.33%**, close to chance. [LG-R001](research/LG-R001/) shows the calculation and its limits. Whether a receiver can use the trace to improve an outcome is still open. A separate [small exact receiver benchmark](liminal-genesis-000.5/) finds only a transient prediction advantage; it does not replace the [16-site CONSOLIDATION protocol](research/LG-R002/PROTOCOL.md).
 
 ## Quick start
 
@@ -36,6 +36,7 @@ The ten original modules have **295 tests** at [b45f13e](https://github.com/safa
 | [000.3 · Persistence](liminal-genesis-000.3/) | The connected graph retained more final activity even with uninterrupted power across 3,200 runs. | 6 |
 | [000.3 · Emergence](liminal-genesis-000.3-emergence/) | On a parallel track with 24 graphs and 1,320 runs, the chosen graph failed to beat the pooled control on held-out seeds. | 44 |
 | [000.4 · Resilience](liminal-genesis-000.4/) | Across 86,400 runs with matched starts, outage penalties varied by topology and parameters. | 12 |
+| [000.5 · Memory receiver benchmark](liminal-genesis-000.5/) | Exact 70-state model: a fixed receiver scores 51.18% after 8 proposals and effectively chance after 32. Durable usefulness remains unproven. | 12 |
 | [001 · Adaptive cell](liminal-genesis-001/) | The frozen learned strategy retained its performance on the specified schedules. | 28 |
 | [002 · Changing environments](liminal-genesis-002/) | Performance improved under scarcity. Rapid changes remained difficult. | 44 |
 | [Memory](liminal-genesis-information-memory/) | Temporary structural differences appeared in 6,400 paired runs. The primary activity effect at lag 32 did not replicate across both blocks. | 29 |
