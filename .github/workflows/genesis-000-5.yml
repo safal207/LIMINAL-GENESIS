@@ -1,0 +1,36 @@
+name: GENESIS-000.5 MEMORY
+on:
+  push:
+    paths:
+      - 'liminal-genesis-000.5/**'
+      - '.github/workflows/genesis-000-5.yml'
+  pull_request:
+    paths:
+      - 'liminal-genesis-000.5/**'
+      - '.github/workflows/genesis-000-5.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    defaults:
+      run:
+        working-directory: liminal-genesis-000.5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install pytest
+      - run: python -m pytest -q
+      - run: python memory.py > reproduced.json
+      - run: python -c "import json; assert json.load(open('summary.json')) == json.load(open('reproduced.json'))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: memory-000-5-${{ matrix.python }}
+          path: liminal-genesis-000.5/reproduced.json
