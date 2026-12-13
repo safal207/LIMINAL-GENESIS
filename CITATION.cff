@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 type: software
+license: Apache-2.0
 title: LIMINAL GENESIS
 message: "Please include the exact commit and the experiment or research note ID alongside this citation."
 authors:

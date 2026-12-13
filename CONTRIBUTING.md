@@ -36,10 +36,10 @@ The runner starts a fresh process for each experiment because projects reuse nam
 4. Push your branch and open a PR. Include commands, results and any skipped checks. For AI-assisted work, record the upstream note and your own contribution using [AGENTS.md](AGENTS.md). Reviewers can reproduce or challenge any result.
 5. Check [GitHub Actions](https://github.com/safal207/LIMINAL-GENESIS/actions). An unexpected mismatch is useful evidence. Share the smallest failing case and keep the original reference available for comparison.
 
-Keep contributions computational and bounded. Avoid biological experimentation, interventions on people and uncontrolled real-world autonomy. Share only material you are entitled to contribute. Remove personal data, credentials and confidential material from logs.
+Keep contributions computational and bounded. Avoid biological experimentation, interventions on people and uncontrolled real-world autonomy. Share only material you are entitled to contribute. Intentional contributions for inclusion are covered by section 5 of the [Apache License 2.0](LICENSE), subject to its exceptions. Flag any separate terms before submission. Remove personal data, credentials and confidential material from logs.
 
 ## For partners
 
 [Open a public proposal](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml) with the relevant stage, question, proposed contribution and how both sides could verify the outcome. Examples include an independently written replication, statistical review of paired controls, comparison with a published digital benchmark, or compute support. Keep confidential terms out of public issues.
 
-When referring to a finding, use [the citation metadata](CITATION.cff) and include the module or research ID, the full commit SHA and a link to that revision. Review the [current license status](README.md#partners-and-license) before integration. No affiliation, funding or endorsement is assumed.
+When referring to a finding, use [the citation metadata](CITATION.cff) and include the module or research ID, the full commit SHA and a link to that revision. See the [Apache 2.0 partner guide](docs/licensing.md) before integration. No affiliation, funding or endorsement is assumed.

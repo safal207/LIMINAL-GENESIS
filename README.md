@@ -1,7 +1,7 @@
 # LIMINAL GENESIS
 
 [![Research QA](https://github.com/safal207/LIMINAL-GENESIS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/safal207/LIMINAL-GENESIS/actions/workflows/ci.yml)
-[Quick start](#quick-start) · [First contribution](CONTRIBUTING.md) · [Research note](research/LG-R001/) · [Agents](AGENTS.md) · [Partners](#partners-and-license) · [По-русски](docs/ru.md)
+[Apache 2.0](LICENSE) · [Quick start](#quick-start) · [First contribution](CONTRIBUTING.md) · [Research note](research/LG-R001/) · [Agents](AGENTS.md) · [Partners](#partners-and-license) · [По-русски](docs/ru.md)
 
 **How long can a digital system retain a trace of a signal after it disappears?** LIMINAL GENESIS explores self-organization, adaptation and history dependence with small, reproducible Python simulations.
 
@@ -56,4 +56,4 @@ The project studies bounded digital models. These experiments establish no biolo
 
 Independent replication, statistical review, software contributions and research support are welcome. [How to collaborate](CONTRIBUTING.md#for-partners) includes the information needed for a first discussion. No affiliation or endorsement is implied.
 
-**License decision pending.** Apache 2.0 is the [recommended option for partner review](docs/licensing.md). The repository currently has no project-wide open-source license. Please obtain permission before redistributing or integrating project materials beyond any rights you already have.
+**[Apache License 2.0](LICENSE)** covers original project code, documentation and results to the extent the project holds the relevant rights, unless otherwise stated. Third-party material retains its own terms. See the [partner guide](docs/licensing.md) for reuse, attribution and contributions.
