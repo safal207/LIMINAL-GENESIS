@@ -1,0 +1,335 @@
+{
+  "study": "LG-R002",
+  "protocol_sha256": "ce9ead3935dad0591d72a8cdd96c2ec6696c39e3b88bfec13e12dc82253abb56",
+  "seeds": 8192,
+  "trajectories": 32768,
+  "readouts": 163840,
+  "units_per_token": 720720,
+  "primary_lag": 512,
+  "one_sided_z": 2.393979799819,
+  "blocks": [
+    {
+      "first_seed": 6000000,
+      "n": 4096,
+      "primary": {
+        "shuffled": {
+          "delta": 0.042268880208,
+          "standard_error": 0.00378329175,
+          "lower": 0.033211756181,
+          "pass": true
+        },
+        "matched": {
+          "delta": 0.022716703869,
+          "standard_error": 0.004488698385,
+          "lower": 0.011970850607,
+          "pass": true
+        },
+        "uniform": {
+          "delta": 0.040821329753,
+          "standard_error": 0.002741603113,
+          "lower": 0.034257987282,
+          "pass": true
+        }
+      },
+      "readouts": [
+        {
+          "lag": 0,
+          "arms": {
+            "local": {
+              "expected": 0.577398390997,
+              "realized": 0.5693359375,
+              "post_moves": 0.0
+            },
+            "shuffled": {
+              "expected": 0.237479654948,
+              "realized": 0.243896484375,
+              "post_moves": 0.0
+            },
+            "matched": {
+              "expected": 0.577398390997,
+              "realized": 0.5693359375,
+              "post_moves": 0.0
+            },
+            "matched_shuffled": {
+              "expected": 0.237479654948,
+              "realized": 0.243896484375,
+              "post_moves": 0.0
+            }
+          },
+          "uniform": 0.233779907227,
+          "interaction": 0.0
+        },
+        {
+          "lag": 32,
+          "arms": {
+            "local": {
+              "expected": 0.373656063988,
+              "realized": 0.375,
+              "post_moves": 8.059814453125
+            },
+            "shuffled": {
+              "expected": 0.235227167039,
+              "realized": 0.2431640625,
+              "post_moves": 7.92724609375
+            },
+            "matched": {
+              "expected": 0.377362932478,
+              "realized": 0.38037109375,
+              "post_moves": 8.059814453125
+            },
+            "matched_shuffled": {
+              "expected": 0.234662010556,
+              "realized": 0.2353515625,
+              "post_moves": 7.92724609375
+            }
+          },
+          "uniform": 0.233779907227,
+          "interaction": -0.004272024972
+        },
+        {
+          "lag": 128,
+          "arms": {
+            "local": {
+              "expected": 0.317062523251,
+              "realized": 0.32373046875,
+              "post_moves": 22.439697265625
+            },
+            "shuffled": {
+              "expected": 0.234423246838,
+              "realized": 0.23779296875,
+              "post_moves": 22.339111328125
+            },
+            "matched": {
+              "expected": 0.302036830357,
+              "realized": 0.31005859375,
+              "post_moves": 22.439697265625
+            },
+            "matched_shuffled": {
+              "expected": 0.238650367374,
+              "realized": 0.240234375,
+              "post_moves": 22.339111328125
+            }
+          },
+          "uniform": 0.233779907227,
+          "interaction": 0.01925281343
+        },
+        {
+          "lag": 512,
+          "arms": {
+            "local": {
+              "expected": 0.274601236979,
+              "realized": 0.272216796875,
+              "post_moves": 72.27294921875
+            },
+            "shuffled": {
+              "expected": 0.232332356771,
+              "realized": 0.230712890625,
+              "post_moves": 72.337890625
+            },
+            "matched": {
+              "expected": 0.25188453311,
+              "realized": 0.251953125,
+              "post_moves": 72.27294921875
+            },
+            "matched_shuffled": {
+              "expected": 0.234337797619,
+              "realized": 0.23974609375,
+              "post_moves": 72.337890625
+            }
+          },
+          "uniform": 0.233779907227,
+          "interaction": 0.024722144717
+        },
+        {
+          "lag": 2048,
+          "arms": {
+            "local": {
+              "expected": 0.246335565476,
+              "realized": 0.24853515625,
+              "post_moves": 260.74267578125
+            },
+            "shuffled": {
+              "expected": 0.238033621652,
+              "realized": 0.2451171875,
+              "post_moves": 262.388671875
+            },
+            "matched": {
+              "expected": 0.233614095052,
+              "realized": 0.254150390625,
+              "post_moves": 260.74267578125
+            },
+            "matched_shuffled": {
+              "expected": 0.232635498047,
+              "realized": 0.236328125,
+              "post_moves": 262.388671875
+            }
+          },
+          "uniform": 0.233779907227,
+          "interaction": 0.007323346819
+        }
+      ]
+    },
+    {
+      "first_seed": 7000000,
+      "n": 4096,
+      "primary": {
+        "shuffled": {
+          "delta": 0.040807524182,
+          "standard_error": 0.003846345491,
+          "lower": 0.031599450773,
+          "pass": true
+        },
+        "matched": {
+          "delta": 0.024693516323,
+          "standard_error": 0.004436795736,
+          "lower": 0.014071916954,
+          "pass": true
+        },
+        "uniform": {
+          "delta": 0.041408720471,
+          "standard_error": 0.002790099327,
+          "lower": 0.034729279042,
+          "pass": true
+        }
+      },
+      "readouts": [
+        {
+          "lag": 0,
+          "arms": {
+            "local": {
+              "expected": 0.571300978888,
+              "realized": 0.560546875,
+              "post_moves": 0.0
+            },
+            "shuffled": {
+              "expected": 0.231240118118,
+              "realized": 0.230224609375,
+              "post_moves": 0.0
+            },
+            "matched": {
+              "expected": 0.571300978888,
+              "realized": 0.560546875,
+              "post_moves": 0.0
+            },
+            "matched_shuffled": {
+              "expected": 0.231240118118,
+              "realized": 0.230224609375,
+              "post_moves": 0.0
+            }
+          },
+          "uniform": 0.231857299805,
+          "interaction": 0.0
+        },
+        {
+          "lag": 32,
+          "arms": {
+            "local": {
+              "expected": 0.371416945685,
+              "realized": 0.369140625,
+              "post_moves": 8.030517578125
+            },
+            "shuffled": {
+              "expected": 0.230329241071,
+              "realized": 0.229248046875,
+              "post_moves": 7.842041015625
+            },
+            "matched": {
+              "expected": 0.368609328497,
+              "realized": 0.372314453125,
+              "post_moves": 8.030517578125
+            },
+            "matched_shuffled": {
+              "expected": 0.231182134719,
+              "realized": 0.230712890625,
+              "post_moves": 7.842041015625
+            }
+          },
+          "uniform": 0.231857299805,
+          "interaction": 0.003660510835
+        },
+        {
+          "lag": 128,
+          "arms": {
+            "local": {
+              "expected": 0.316516694568,
+              "realized": 0.319091796875,
+              "post_moves": 22.4931640625
+            },
+            "shuffled": {
+              "expected": 0.230904134115,
+              "realized": 0.22900390625,
+              "post_moves": 22.286865234375
+            },
+            "matched": {
+              "expected": 0.295527721587,
+              "realized": 0.29296875,
+              "post_moves": 22.4931640625
+            },
+            "matched_shuffled": {
+              "expected": 0.224557059152,
+              "realized": 0.2255859375,
+              "post_moves": 22.286865234375
+            }
+          },
+          "uniform": 0.231857299805,
+          "interaction": 0.014641898019
+        },
+        {
+          "lag": 512,
+          "arms": {
+            "local": {
+              "expected": 0.273266020275,
+              "realized": 0.277587890625,
+              "post_moves": 72.17578125
+            },
+            "shuffled": {
+              "expected": 0.232458496094,
+              "realized": 0.23291015625,
+              "post_moves": 71.961669921875
+            },
+            "matched": {
+              "expected": 0.248572503953,
+              "realized": 0.2412109375,
+              "post_moves": 72.17578125
+            },
+            "matched_shuffled": {
+              "expected": 0.224310593378,
+              "realized": 0.215087890625,
+              "post_moves": 71.961669921875
+            }
+          },
+          "uniform": 0.231857299805,
+          "interaction": 0.016545613607
+        },
+        {
+          "lag": 2048,
+          "arms": {
+            "local": {
+              "expected": 0.245570591518,
+              "realized": 0.2412109375,
+              "post_moves": 262.5771484375
+            },
+            "shuffled": {
+              "expected": 0.230001395089,
+              "realized": 0.2392578125,
+              "post_moves": 261.4169921875
+            },
+            "matched": {
+              "expected": 0.233268810454,
+              "realized": 0.23681640625,
+              "post_moves": 262.5771484375
+            },
+            "matched_shuffled": {
+              "expected": 0.230225190662,
+              "realized": 0.222900390625,
+              "post_moves": 261.4169921875
+            }
+          },
+          "uniform": 0.231857299805,
+          "interaction": 0.012525576637
+        }
+      ]
+    }
+  ],
+  "all_six_pass": true
+}

@@ -1,11 +1,13 @@
 # LIMINAL GENESIS
 
 [![Research QA](https://github.com/safal207/LIMINAL-GENESIS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/safal207/LIMINAL-GENESIS/actions/workflows/ci.yml)
-[Apache 2.0](LICENSE) · [Quick start](#quick-start) · [First contribution](CONTRIBUTING.md) · [Research note](research/LG-R001/) · [Agents](AGENTS.md) · [Partners](#partners-and-license) · [По-русски](docs/ru.md)
+[Apache 2.0](LICENSE) · [Quick start](#quick-start) · [First contribution](CONTRIBUTING.md) · [Latest result](research/LG-R002/) · [Agents](AGENTS.md) · [Partners](#partners-and-license) · [По-русски](docs/ru.md)
 
-**How long can a digital system retain a trace of a signal after it disappears?** LIMINAL GENESIS explores self-organization, adaptation and history dependence with small, reproducible Python simulations.
+**Can a digital system use a trace of a past signal to make a better choice?** LIMINAL GENESIS explores self-organization, adaptation and history dependence with small, reproducible Python simulations.
 
-In one 16-site ring model, an outside observer can infer the earlier input with **57.40% accuracy after 512 proposals**. By 2,048 proposals that drops to **50.33%**, close to chance. [LG-R001](research/LG-R001/) shows the calculation and its limits. Whether a receiver can use the trace to improve an outcome is still open. A separate [small exact receiver benchmark](liminal-genesis-000.5/) finds only a transient prediction advantage; it does not replace the [16-site CONSOLIDATION protocol](research/LG-R002/PROTOCOL.md).
+**[CONSOLIDATION · LG-R002](research/LG-R002/)** tested a fixed decision rule on 8,192 paired seeds. After 512 steps without the input, the receiver had a **27.39%** expected chance of collecting a token when the original pattern returned. A control that moved at exactly the same times reached **25.02%**. All six planned comparisons passed. The task assumes a recurring pattern and a built-in rule.
+
+In a separate 16-site ring model, an outside observer can infer the earlier input with **57.40% accuracy after 512 proposals**. By 2,048 proposals that drops to **50.33%**, close to chance. [LG-R001](research/LG-R001/) shows the calculation and its limits. A [smaller receiver benchmark](liminal-genesis-000.5/) shows only a transient prediction advantage. [STABILIZATION](research/LG-STABILIZATION-001/) found no replicated structural advantage over calibrated slowdown. [How these tasks differ](research/LG-R002/README.md#related-results).
 
 ## Quick start
 
@@ -27,7 +29,7 @@ A match means the original computation reproduced. [Run all tests](CONTRIBUTING.
 
 ## Experiment map
 
-The ten original modules have **295 tests** at [b45f13e](https://github.com/safal207/LIMINAL-GENESIS/tree/b45f13e3d63cd087231dc214fbe8808bceda3d1d). Each row summarizes the original experiment. Follow-up analyses live under [research](research/).
+The **13 modules have 374 tests**. The original 295 are preserved at [b45f13e](https://github.com/safal207/LIMINAL-GENESIS/tree/b45f13e3d63cd087231dc214fbe8808bceda3d1d). Each row summarizes the original experiment. Follow-up analyses live under [research](research/).
 
 | Module | Original finding | Tests |
 | --- | --- | ---: |
@@ -36,24 +38,22 @@ The ten original modules have **295 tests** at [b45f13e](https://github.com/safa
 | [000.3 · Persistence](liminal-genesis-000.3/) | The connected graph retained more final activity even with uninterrupted power across 3,200 runs. | 6 |
 | [000.3 · Emergence](liminal-genesis-000.3-emergence/) | On a parallel track with 24 graphs and 1,320 runs, the chosen graph failed to beat the pooled control on held-out seeds. | 44 |
 | [000.4 · Resilience](liminal-genesis-000.4/) | Across 86,400 runs with matched starts, outage penalties varied by topology and parameters. | 12 |
-| [000.5 · Memory receiver benchmark](liminal-genesis-000.5/) | Exact 70-state model: a fixed receiver scores 51.18% after 8 proposals and effectively chance after 32. Durable usefulness remains unproven. | 12 |
+| [000.5 · Memory receiver benchmark](liminal-genesis-000.5/) | In an exact 70-state model, a fixed receiver scores 51.18% after 8 proposals and effectively chance after 32. Durable usefulness remains unproven. | 12 |
 | [001 · Adaptive cell](liminal-genesis-001/) | The frozen learned strategy retained its performance on the specified schedules. | 28 |
 | [002 · Changing environments](liminal-genesis-002/) | Performance improved under scarcity. Rapid changes remained difficult. | 44 |
 | [Memory](liminal-genesis-information-memory/) | Temporary structural differences appeared in 6,400 paired runs. The primary activity effect at lag 32 did not replicate across both blocks. | 29 |
 | [Retention](liminal-genesis-information-retention/) | In 2,880 paired runs, one of 18 structural comparisons favored the local rule in both blocks. No probe advantage replicated. | 32 |
 | [Heritage](liminal-genesis-information-heritage/) | Across 3,000 trajectories, strong imposed signals briefly increased overlap with the donor. Durable transmission remains unproven. | 35 |
-
 | [Stabilization](liminal-genesis-information-stabilization/) | In 7,200 trajectories, local retention beat neutral diffusion in two comparisons but not calibrated slowdown in any of 24 comparisons across both blocks. | 31 |
-
-[Research follow-up: stabilization](research/LG-STABILIZATION-001/). The ten original modules and LG-R001 results remain unchanged.
+| [Consolidation](liminal-genesis-information-consolidation/) | A fixed receiver action earned more expected tokens at lag 512 in both blocks when the target returned. | 36 |
 
 [Historical summaries](results/) and [original archive hashes](archives/SHA256SUMS) document earlier stages. The repository includes selected results, source and tests. The original ZIPs and some raw datasets are kept separately.
 
 ## Collaboration
 
 - **New contributors** can [pick a small task](CONTRIBUTING.md#pick-one-task). An independent reproduction report is valuable even without a code change.
-- **Research agents** should read [AGENTS.md](AGENTS.md) and [LG-R001 provenance](research/LG-R001/provenance.json). **Astra 6.3 Max** is the maintainer's name for the lead research role. Each contributor records their own part and can challenge earlier findings.
-- **Researchers** can [propose a controlled comparison](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml). The next open question is how to measure a useful action after the signal disappears.
+- **Research agents** should read [AGENTS.md](AGENTS.md) and [LG-R002 provenance](research/LG-R002/provenance.json). **Astra 6.3 Max** is the maintainer's name for the lead research role. Each contributor records their own part and can challenge earlier findings.
+- **Researchers** can [propose a controlled comparison](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml). How does the 16-site receiver perform when the target returns only some of the time?
 
 The project studies bounded digital models. These experiments establish no biological life, physical wave genetics, consciousness or human enhancement.
 

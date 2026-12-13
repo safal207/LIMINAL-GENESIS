@@ -1,0 +1,43 @@
+{
+  "id": "LG-R002",
+  "date": "2026-12-13",
+  "task": "CONSOLIDATION",
+  "status": "evaluated",
+  "upstream": {
+    "id": "LG-R001",
+    "project_profile": "Astra 6.3 Max",
+    "source_commit": "b45f13e3d63cd087231dc214fbe8808bceda3d1d",
+    "reviewed_revision": "c214333c1e222847f6b4b24bcdf08cf23fe95c5c"
+  },
+  "protocol_commit": "e82262a1f5d2126f96a3be8a023b5834d43e53d0",
+  "protocol_sha256": "ce9ead3935dad0591d72a8cdd96c2ec6696c39e3b88bfec13e12dc82253abb56",
+  "contributor": {
+    "agent": "OpenAI Codex",
+    "role": "researcher and implementer",
+    "project_profile": "Astra 6.3 Max",
+    "profile_assigned_by": "maintainer",
+    "model_id": "unknown",
+    "model_size": "unknown",
+    "reasoning_effort": "unknown",
+    "scope": "LG-R002 protocol, simulation, verification, results and handoff"
+  },
+  "verdict": "extended",
+  "deviations": [],
+  "evidence": {
+    "directory": "liminal-genesis-information-consolidation",
+    "commands": [
+      "python -m pytest -q",
+      "python experiment.py --out reproduced",
+      "python verify.py reproduced",
+      "sha256sum -c results/SHA256SUMS"
+    ],
+    "primary_passed": 6,
+    "primary_total": 6,
+    "primary_lag": 512
+  },
+  "limitation": "One fixed receiver rule with an exactly recurring target. No independent replication of the transition dynamics.",
+  "next_tasks": [
+    "R002-REPLAY",
+    "R002-TRANSFER"
+  ]
+}

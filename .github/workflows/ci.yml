@@ -8,7 +8,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: ['000', '000.2', '000.3-emergence', 'information-memory', 'information-retention', 'information-heritage', 'information-stabilization', '001', '002']
+        project: ['000', '000.2', '000.3-emergence', 'information-memory', 'information-retention', 'information-heritage', 'information-stabilization', 'information-consolidation', '001', '002']
         python: ['3.11', '3.12', '3.13']
     defaults:
       run:
@@ -137,3 +137,28 @@ jobs:
         with:
           name: genesis-information-stabilization-reproduced-results
           path: liminal-genesis-information-stabilization/reproduced/
+  information-consolidation:
+    name: Reproduce CONSOLIDATION and audit the readouts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: liminal-genesis-information-consolidation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run both frozen evaluation blocks
+        run: python experiment.py --out reproduced
+      - name: Check both output hashes and the published summary
+        run: |
+          sha256sum -c results/SHA256SUMS
+          cmp reproduced/summary.json results/summary.json
+      - name: Re-score all recorded decisions from the CSV
+        run: python verify.py reproduced
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-information-consolidation-results
+          path: liminal-genesis-information-consolidation/reproduced/
+          if-no-files-found: error
