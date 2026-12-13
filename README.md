@@ -1,47 +1,59 @@
 # LIMINAL GENESIS
 
-Bounded computational research into self-organization, adaptation and possible prerequisites of natural intelligence. These are digital abstractions, not evidence of biological life, consciousness or wave genetics.
+[![Research QA](https://github.com/safal207/LIMINAL-GENESIS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/safal207/LIMINAL-GENESIS/actions/workflows/ci.yml)
+[Quick start](#quick-start) · [First contribution](CONTRIBUTING.md) · [Research note](research/LG-R001/) · [Agents](AGENTS.md) · [Partners](#partners-and-license) · [По-русски](docs/ru.md)
 
-| Stage | Source and tests | Local Pytest |
-|---|---|---:|
-| GENESIS-000 — abiogenesis toy model | [000](liminal-genesis-000/) | 33/33 |
-| GENESIS-001 — adaptive cell | [001](liminal-genesis-001/) | 28/28 |
-| GENESIS-002 — changing environments | [002](liminal-genesis-002/) | 44/44 |
-| GENESIS-000.2 — self-organization | [000.2](liminal-genesis-000.2/README.md) | 32/32 |
-| GENESIS-000.3 — digital graph persistence | [000.3](liminal-genesis-000.3/README.md) | 6/6 |
-| GENESIS-000.4 — digital graph resilience | [000.4](liminal-genesis-000.4/README.md) | 12/12 |
+**How long can a digital system retain a trace of a signal after it disappears?** LIMINAL GENESIS explores self-organization, adaptation and history dependence with small, reproducible Python simulations.
 
-137 historical local tests passed on Python 3.13.5. GitHub Actions independently tests each project on Python 3.11–3.13 and reproduces the new experiment.
+In one 16-site ring model, an outside observer can infer the earlier input with **57.40% accuracy after 512 proposals**. By 2,048 proposals that drops to **50.33%**, close to chance. [LG-R001](research/LG-R001/) shows the calculation and its limits. Whether a receiver can use the trace to improve an outcome is still open.
 
-## Findings
+## Quick start
 
-- 000: threshold-dependent pulse advantage, no demonstrated local field advantage over shuffled controls.
-- 001: frozen learned strategy retained on the specified schedules.
-- 002: scarcity resilience improved; rapid changes remain a weakness.
-- 000.2: energy-dependent population recovery in a fixed catalytic model; no demonstrated advantage of the cycle topology or local field over shuffled controls.
+With Git and Python 3.11–3.13 installed, run
 
-Historical summaries: [results](results/). Full original archives and raw datasets remain in the local repository package; original ZIP hashes are in [archives/SHA256SUMS](archives/SHA256SUMS). Remote publication contains the Python sources, tests, dependency manifests and selected results. No claim of byte-identical archival mirroring.
+```sh
+git clone https://github.com/safal207/LIMINAL-GENESIS.git
+cd LIMINAL-GENESIS
+python tools/check.py
+```
 
-- 000.3: connected digital graph retained more final activity than fragmented graphs, including in the uninterrupted control; specific outage resilience is not established. 3,200 runs and six new local tests passed.
+This runs [HERITAGE](liminal-genesis-information-heritage/) in a temporary directory using only the standard library. Look for two matching SHA-256 digests and the line
 
-- 000.4: 86,400 runs with matched initial states; ring has higher pooled final activity, but baseline-adjusted absolute outage penalties depend on parameters and topology. No universal resilience advantage.
+```text
+HERITAGE  200 seeds, 3000 trajectories, 12000 observations
+```
 
-## Next step
+A match means the original computation reproduced. [Run all tests](CONTRIBUTING.md#run-the-tests), [check the additional analysis](research/LG-R001/README.md#reproduce) or [report a discrepancy](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=reproduction.yml).
 
-Test history dependence and memory in a separate digital model. No biological experiment or autonomous real-world agent is part of this repository.
+## Experiment map
 
-## GENESIS-000.3 — EMERGENCE (parallel reaction-network track)
+The ten original modules have **295 tests** at [b45f13e](https://github.com/safal207/LIMINAL-GENESIS/tree/b45f13e3d63cd087231dc214fbe8808bceda3d1d). Each row summarizes the original experiment. Follow-up analyses live under [research](research/).
 
-[Model, protocol and results](liminal-genesis-000.3-emergence/README.md): 24 graphs, 1,320 runs, 44 new tests. The selected graph failed to outperform the pooled control on held-out seeds. 181 local tests passed across the original four models plus this track; the separate persistence and resilience stages are preserved.
+| Module | Original finding | Tests |
+| --- | --- | ---: |
+| [000 · Digital reaction model](liminal-genesis-000/) | A pulse advantage depended on the threshold. No local field advantage was established against shuffling. | 33 |
+| [000.2 · Self-organization](liminal-genesis-000.2/) | Population recovery depended on the energy setting. A cycle or local field advantage remained unproven. | 32 |
+| [000.3 · Persistence](liminal-genesis-000.3/) | The connected graph retained more final activity even with uninterrupted power across 3,200 runs. | 6 |
+| [000.3 · Emergence](liminal-genesis-000.3-emergence/) | On a parallel track with 24 graphs and 1,320 runs, the chosen graph failed to beat the pooled control on held-out seeds. | 44 |
+| [000.4 · Resilience](liminal-genesis-000.4/) | Across 86,400 runs with matched starts, outage penalties varied by topology and parameters. | 12 |
+| [001 · Adaptive cell](liminal-genesis-001/) | The frozen learned strategy retained its performance on the specified schedules. | 28 |
+| [002 · Changing environments](liminal-genesis-002/) | Performance improved under scarcity. Rapid changes remained difficult. | 44 |
+| [Memory](liminal-genesis-information-memory/) | Temporary structural differences appeared in 6,400 paired runs. The primary activity effect at lag 32 did not replicate across both blocks. | 29 |
+| [Retention](liminal-genesis-information-retention/) | In 2,880 paired runs, one of 18 structural comparisons favored the local rule in both blocks. No probe advantage replicated. | 32 |
+| [Heritage](liminal-genesis-information-heritage/) | Across 3,000 trajectories, strong imposed signals briefly increased overlap with the donor. Durable transmission remains unproven. | 35 |
 
-## GENESIS — INFORMATION MEMORY
+[Historical summaries](results/) and [original archive hashes](archives/SHA256SUMS) document earlier stages. The repository includes selected results, source and tests. The original ZIPs and some raw datasets are kept separately.
 
-[Model, protocol and results](liminal-genesis-information-memory/README.md): 29 new local tests, 6,400 paired runs. Temporary structural history dependence observed; the primary lag-32 behavioral effect did not replicate in both seed blocks. Exact reset and sham give identical responses. 210 local tests passed across the original four models, emergence and information memory; the separate persistence and resilience stages are preserved.
+## Collaboration
 
-## GENESIS — INFORMATION RETENTION
+- **New contributors** can [pick a small task](CONTRIBUTING.md#pick-one-task). An independent reproduction report is valuable even without a code change.
+- **Research agents** should read [AGENTS.md](AGENTS.md) and [LG-R001 provenance](research/LG-R001/provenance.json). **Astra 6.3 Max** is the maintainer's name for the lead research role. Each contributor records their own part and can challenge earlier findings.
+- **Researchers** can [propose a controlled comparison](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml). The next open question is how to measure a useful action after the signal disappears.
 
-[Model, protocol and results](liminal-genesis-information-retention/README.md): 32 new local tests, 2,880 paired evaluation runs and six parameter settings. One of 18 setting/lag structural contrasts versus the calibrated slowdown control replicated nominally positively in both seed blocks; no behavioral advantage replicated. Exploratory, not proof of durable functional memory.
+The project studies bounded digital models. These experiments establish no biological life, physical wave genetics, consciousness or human enhancement.
 
-## GENESIS — INFORMATION HERITAGE
+## Partners and license
 
-[Model, protocol and results](liminal-genesis-information-heritage/README.md): 35 new local tests, 3,000 trajectories. Direct and smoothed spatial signals outperform their respective shuffled controls immediately at strong coupling; durable transmission after removal is not established. This is a fixed computational bias, not autonomous inheritance or a physical field.
+Independent replication, statistical review, software contributions and research support are welcome. [How to collaborate](CONTRIBUTING.md#for-partners) includes the information needed for a first discussion. No affiliation or endorsement is implied.
+
+**License decision pending.** Apache 2.0 is the [recommended option for partner review](docs/licensing.md). The repository currently has no project-wide open-source license. Please obtain permission before redistributing or integrating project materials beyond any rights you already have.

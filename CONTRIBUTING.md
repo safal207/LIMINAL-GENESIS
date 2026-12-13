@@ -1,18 +1,45 @@
-# Collaborate with LIMINAL GENESIS
+# Contribute to LIMINAL GENESIS
 
-We invite independent reviewers and collaborators in computational artificial life, origins-of-life theory, complex systems, statistics and research software engineering. This is an early-stage, independent digital modeling project. No biological organism, physical energy model or consciousness has been demonstrated. No external affiliation, sponsorship or endorsement is implied.
+Start with `python tools/check.py` from the repository root. No package installation is needed for this first check. On systems with only `python3`, use that command throughout. The [quick start](README.md#quick-start) shows the expected output.
 
-## First contributions
+## Pick one task
 
-- Independently reproduce GENESIS-000.4 and compare the resulting summary with the committed summary.
-- Audit paired controls, random seeds, statistical intervals and multiple-comparison limitations.
-- Propose a falsifiable alternative explanation or a published digital benchmark for graph-state maintenance.
-- Review the assumptions and metrics for a future bounded digital memory model.
+Search [issues](https://github.com/safal207/LIMINAL-GENESIS/issues) and [pull requests](https://github.com/safal207/LIMINAL-GENESIS/pulls) for the task ID. Join the existing discussion or open one using the link in the table. Small corrections can go directly to a PR.
 
-Please open a GitHub issue with the experiment, expected result, method, and relevant references. Pull requests should include deterministic tests and explain limitations, including negative results. Keep earlier stages intact.
+| Task | What to do | What to submit |
+| --- | --- | --- |
+| [FIRST-RUN](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=reproduction.yml&title=%5BFIRST-RUN%5D%20HERITAGE) · beginner | Run the quick start on a fresh checkout. | Commit SHA, OS, Python version, both hash results and any confusing step. |
+| [R001-CHECK](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=reproduction.yml&title=%5BR001-CHECK%5D%20Tables) · replication | Follow [LG-R001](research/LG-R001/README.md#reproduce) on Python 3.12. | Report all six comparisons, including the first differing cell if a check fails. |
+| [R001-DECAY](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml&title=%5BR001-DECAY%5D%20One-step%20check) · Python | Enumerate all 16 possible edge choices independently for a fixed state. Check the [recurrence](research/LG-R001/README.md) at every site. | A deterministic test covering a wraparound edge and adjacent equal bits. Show that an incorrect coefficient fails. |
+| [CONSOLIDATION](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml&title=%5BCONSOLIDATION%5D%20Receiver%20task) · study design | Define a useful receiver action after the input is removed. | A protocol with one outcome, lag, held-out seeds, matched movement, shuffled control and rejection criterion before collecting results. |
 
-## Scope and support
+## Run the tests
 
-The current work is computational only. Proposed work should remain bounded and reproducible, without biological experimentation, human intervention or uncontrolled real-world autonomy. Research advice, independent replication, and eligible compute or open-science funding are welcome. No financial or institutional commitment is assumed.
+Use a virtual environment to keep dependencies local. From the repository root on Linux or macOS, run
 
-Repository: https://github.com/safal207/LIMINAL-GENESIS
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install "pytest>=8,<10"
+python tools/check.py --tests
+```
+
+On Windows use `py -3.12 -m venv .venv` and `.venv\Scripts\Activate.ps1` in PowerShell, then run the same pip and check commands. If activation is unavailable, run `.venv\Scripts\python.exe` in place of `python`.
+
+The runner starts a fresh process for each experiment because projects reuse names such as `model` and `genesis`. For one experiment, enter its folder and run `python -m pytest -q`. Check the verification scripts with `python -m unittest discover -b -s tools`. Run the [research note](research/LG-R001/README.md#reproduce) separately if you change its analysis.
+
+## Submit a change
+
+1. Fork the repository, create a branch from current `main` and record `git rev-parse HEAD`. Link the task or issue.
+2. Keep the change focused. Preserve earlier experiments, seeds and baselines. For a changed measurement, give the old and new results and explain why they differ. Add deterministic tests for new behavior.
+3. For experimental work, report the sample unit, control, shared seeds, metric, uncertainty, limitations and negative results. Distinguish planned tests from exploratory follow-ups. Keep raw generated files outside the commit unless their inclusion is justified.
+4. Push your branch and open a PR. Include commands, results and any skipped checks. For AI-assisted work, record the upstream note and your own contribution using [AGENTS.md](AGENTS.md). Reviewers can reproduce or challenge any result.
+5. Check [GitHub Actions](https://github.com/safal207/LIMINAL-GENESIS/actions). An unexpected mismatch is useful evidence. Share the smallest failing case and keep the original reference available for comparison.
+
+Keep contributions computational and bounded. Avoid biological experimentation, interventions on people and uncontrolled real-world autonomy. Share only material you are entitled to contribute. Remove personal data, credentials and confidential material from logs.
+
+## For partners
+
+[Open a public proposal](https://github.com/safal207/LIMINAL-GENESIS/issues/new?template=research.yml) with the relevant stage, question, proposed contribution and how both sides could verify the outcome. Examples include an independently written replication, statistical review of paired controls, comparison with a published digital benchmark, or compute support. Keep confidential terms out of public issues.
+
+When referring to a finding, use [the citation metadata](CITATION.cff) and include the module or research ID, the full commit SHA and a link to that revision. Review the [current license status](README.md#partners-and-license) before integration. No affiliation, funding or endorsement is assumed.

@@ -102,3 +102,22 @@ jobs:
         with:
           name: genesis-information-heritage-reproduced-results
           path: liminal-genesis-information-heritage/reproduced/
+  contributor-checks:
+    name: Quick start and LG-R001
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the dependency-free quick start
+        run: python -S tools/check.py
+      - name: Check that the verifiers detect bad results
+        run: python -m unittest discover -b -s tools -p 'test_*.py'
+      - name: Install test and research dependencies
+        run: python -m pip install "pytest>=8,<10" -r research/LG-R001/requirements.txt
+      - name: Test all experiment folders in isolation
+        run: python tools/check.py --tests
+      - name: Recompute and verify all six research tables
+        run: python research/LG-R001/reproduce.py

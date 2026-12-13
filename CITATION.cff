@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: LIMINAL GENESIS
+message: "Please include the exact commit and the experiment or research note ID alongside this citation."
+authors:
+  - name: "LIMINAL GENESIS contributors"
+repository-code: "https://github.com/safal207/LIMINAL-GENESIS"
+abstract: "Reproducible digital simulations of self-organization, adaptation and history dependence."
+keywords:
+  - computational modeling
+  - artificial life
+  - reproducibility

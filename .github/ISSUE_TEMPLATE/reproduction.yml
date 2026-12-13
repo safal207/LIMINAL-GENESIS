@@ -1,0 +1,50 @@
+name: Reproduction report
+description: Share a successful run or the smallest discrepancy you found.
+title: "[Reproduction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Matching results are welcome. Paste only public information. Remove credentials, private paths and personal data.
+  - type: input
+    id: target
+    attributes:
+      label: Experiment or research task
+      placeholder: FIRST-RUN / HERITAGE or R001-CHECK / LG-R001
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Commit tested
+      description: Run `git rev-parse HEAD` or link to a specific commit.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS, Python version and relevant dependency versions
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Commands and settings
+      description: Include changed parameters or seed ranges.
+      placeholder: python tools/check.py
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed results
+      description: Include both hashes or the first mismatching row and column. Mention any skipped checks or confusing instructions.
+    validations:
+      required: true
+  - type: textarea
+    id: research
+    attributes:
+      label: Research credit and follow-up
+      description: For AI-assisted work, include the original research reference and your own role as described in AGENTS.md.

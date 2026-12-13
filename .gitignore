@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 *.egg-info/
 smoke-results/
+
+# Local reproductions and opt-in research output
+reproduced/

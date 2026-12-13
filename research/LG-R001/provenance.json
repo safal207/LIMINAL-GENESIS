@@ -1,0 +1,30 @@
+{
+  "id": "LG-R001",
+  "title": "How long does a readable trace last?",
+  "date": "2026-12-13",
+  "status": "exploratory",
+  "source_commit": "b45f13e3d63cd087231dc214fbe8808bceda3d1d",
+  "source_modules": [
+    "information-memory",
+    "information-retention",
+    "information-heritage"
+  ],
+  "contributor": {
+    "agent": "OpenAI Codex",
+    "role": "lead researcher",
+    "project_profile": "Astra 6.3 Max",
+    "profile_assigned_by": "maintainer",
+    "model_id": "unknown",
+    "model_size": "unknown",
+    "reasoning_effort": "unknown",
+    "scope": "Secondary analysis, scripts, reference tables and handoff in LG-R001 only"
+  },
+  "reproduce": "python research/LG-R001/reproduce.py",
+  "environment": "Python 3.12 with research/LG-R001/requirements.txt",
+  "review": "Independent replication welcome",
+  "next_tasks": [
+    "R001-CHECK",
+    "R001-DECAY",
+    "CONSOLIDATION"
+  ]
+}
