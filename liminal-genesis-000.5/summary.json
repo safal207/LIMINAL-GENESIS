@@ -1,0 +1,116 @@
+{
+  "drive": 64,
+  "lags": [
+    0,
+    8,
+    32,
+    128
+  ],
+  "rows": [
+    {
+      "accuracy": 0.5890104676122406,
+      "bayes": 0.6295879128994101,
+      "count_only": 0.5,
+      "lag": 0,
+      "mode": "local",
+      "reset": 0.5,
+      "score_q25": 0.4554947661938797,
+      "score_q50": 0.5,
+      "score_q75": 0.5445052338061204,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5118004404443914,
+      "bayes": 0.5170940980518729,
+      "count_only": 0.5,
+      "lag": 8,
+      "mode": "local",
+      "reset": 0.5,
+      "score_q25": 0.4940997797778043,
+      "score_q50": 0.5,
+      "score_q75": 0.5059002202221957,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5000790682947706,
+      "bayes": 0.5001145221297246,
+      "count_only": 0.5,
+      "lag": 32,
+      "mode": "local",
+      "reset": 0.5,
+      "score_q25": 0.4999604658526147,
+      "score_q50": 0.5,
+      "score_q75": 0.5000395341473852,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5000000000001593,
+      "bayes": 0.5000000000002308,
+      "count_only": 0.5,
+      "lag": 128,
+      "mode": "local",
+      "reset": 0.5,
+      "score_q25": 0.49999999999992034,
+      "score_q50": 0.5,
+      "score_q75": 0.5000000000000797,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5890104676122406,
+      "bayes": 0.6295879128994101,
+      "count_only": 0.5,
+      "lag": 0,
+      "mode": "matched",
+      "reset": 0.5,
+      "score_q25": 0.4554947661938797,
+      "score_q50": 0.5,
+      "score_q75": 0.5445052338061204,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5017407820754213,
+      "bayes": 0.5053262491399373,
+      "count_only": 0.5,
+      "lag": 8,
+      "mode": "matched",
+      "reset": 0.5,
+      "score_q25": 0.49912960896228936,
+      "score_q50": 0.5,
+      "score_q75": 0.5008703910377107,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5000007695965255,
+      "bayes": 0.500002440310937,
+      "count_only": 0.5,
+      "lag": 32,
+      "mode": "matched",
+      "reset": 0.5,
+      "score_q25": 0.49999961520173725,
+      "score_q50": 0.5,
+      "score_q75": 0.5000003847982627,
+      "sham": 0.5,
+      "shuffled": 0.5
+    },
+    {
+      "accuracy": 0.5,
+      "bayes": 0.5,
+      "count_only": 0.5,
+      "lag": 128,
+      "mode": "matched",
+      "reset": 0.5,
+      "score_q25": 0.5,
+      "score_q50": 0.5,
+      "score_q75": 0.5,
+      "sham": 0.5,
+      "shuffled": 0.5
+    }
+  ],
+  "states": 70
+}
